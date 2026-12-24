@@ -1,0 +1,21 @@
+{% extends "assistant/base.html" %}
+
+{% block title %}Privacy choices{% endblock %}
+
+{% block content %}
+<main class="chat page">
+  <h1>Privacy choices</h1>
+  <p>Ivy saves some details from your chats so you don't have to repeat them.
+  New details can take a few minutes to appear.</p>
+
+  <h2>What we remember about you</h2>
+  {% if facts %}
+    <ul>{% for fact in facts %}<li>{{ fact }}</li>{% endfor %}</ul>
+  {% else %}
+    <p>Nothing to show yet.</p>
+  {% endif %}
+
+  <p><a href="{% url 'delete_data' %}">Delete my data</a></p>
+  <p><a href="{% url 'chat' %}">Back to chat</a></p>
+</main>
+{% endblock %}

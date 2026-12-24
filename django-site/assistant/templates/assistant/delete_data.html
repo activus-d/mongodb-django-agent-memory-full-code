@@ -1,0 +1,16 @@
+{% extends "assistant/base.html" %}
+
+{% block title %}Delete my data{% endblock %}
+
+{% block content %}
+<main class="chat page">
+  <h1>Delete your data?</h1>
+  <p>This removes what Ivy remembers about you and your past chats with her.
+  You can't undo it. Details from recent messages may still be saved afterward.</p>
+  <form method="post" action="{% url 'delete_data' %}">
+    {% csrf_token %}
+    <button type="submit">Delete my data</button>
+  </form>
+  <p><a href="{% url 'privacy' %}">Cancel</a></p>
+</main>
+{% endblock %}
