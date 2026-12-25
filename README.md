@@ -72,7 +72,7 @@ Connect the workspace to your cluster. When asked, keep the existing connection 
 agentengine atlas setup
 ```
 
-Check that `agentengine atlas status` shows the link as `linked` and egress sync as `ok`. The sync can take several minutes. Then store the memory settings, build, and deploy:
+Check that `agentengine atlas status` shows the link as `linked` and `egress sync` as `ok`. The sync can take several minutes. Then store the memory settings, build, and deploy:
 
 ```bash
 agentengine memory configure ../../project-config.yaml
