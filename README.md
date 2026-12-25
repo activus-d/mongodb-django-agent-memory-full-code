@@ -124,12 +124,6 @@ Open the [chat page](http://127.0.0.1:8000/) and tell Ivy that you only buy unsc
 
 If the memory deploy fails or an answer ignores a saved fact, run `agentengine memory status` and `agentengine logs`. Records and failed tasks are in the `mdb_memory_<project-id>` database.
 
-## Know the Limits
-
-- Health details can be saved even though the chat asks visitors not to share them.
-- The privacy page reads and deletes Agent Engine's databases directly, so a future release could break it.
-- Details from recent messages can still be saved after a visitor deletes their data.
-
 ## Clean Up
 
 First stop the memory service from using your key. In `project-config.yaml`, set `api_key_secret: null` under `extraction_llm` and replace the `enabled` list with `[]`. From the agent folder, apply the change:
