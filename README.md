@@ -1,6 +1,6 @@
 # Give Your Django App's Agent Long-Term Memory
 
-This repository holds the complete code for the DataCamp tutorial *Give Your Django App's Agent Long-Term Memory*. Ivy, a support assistant for the fictional Juniper & Pine store, remembers each visitor across chats. Visitors can see what is saved about them and delete it.
+This repository holds the complete code for the DataCamp tutorial *Give Your Django App's Agent Long-Term Memory*. Ivy, a support agent for the fictional Juniper & Pine store, remembers each visitor across chats. Visitors can see what is saved about them and delete it.
 
 | Folder | What it contains |
 | --- | --- |
